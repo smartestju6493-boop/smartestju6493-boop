@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=wave&color=auto&height=300&section=header&text=AI%20&%20Data%20Engineer&fontSize=70)
+![header](https://capsule-render.vercel.app/api?type=wave&color=auto&height=300&section=header&text=Data Engineer%20&%20Data%20Engineer&fontSize=70)
 
 # 👋 Hello, I'm Lee Ju-hyung!
 **AI 서빙과 데이터 파이프라인 구축을 탐구하는 데이터 엔지니어입니다.**
