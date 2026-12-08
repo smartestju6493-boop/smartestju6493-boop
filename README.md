@@ -11,8 +11,6 @@
 
 <a href="mailto:smartestju6493@gmail.com"><img src="https://img.shields.io/badge/Gmail-smartestju6493-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" /></a>
 <img src="https://img.shields.io/badge/Multicampus-Data_Engineer_4%EA%B8%B0-4F46E5?style=flat-square" alt="Multicampus" />
-<img src="https://img.shields.io/badge/Sejong_Univ.-%EC%84%B8%EC%A2%85%EB%8C%80-06B6D4?style=flat-square" alt="Sejong University" />
-
 </div>
 
 <br/>
